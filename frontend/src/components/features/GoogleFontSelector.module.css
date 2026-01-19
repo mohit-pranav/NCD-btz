@@ -1,0 +1,113 @@
+.fontSelector {
+    margin-top: 1rem;
+}
+
+.label {
+    display: block;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.trigger {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: rgba(31, 41, 55, 0.9);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.trigger:hover:not(:disabled) {
+    border-color: rgba(99, 102, 241, 0.5);
+}
+
+.trigger.open {
+    border-color: #6366f1;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.trigger:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.selectedFont {
+    font-size: 1rem;
+}
+
+.arrow {
+    color: #9ca3af;
+    transition: transform 0.2s;
+}
+
+.arrow.rotated {
+    transform: rotate(180deg);
+}
+
+.dropdown {
+    position: relative;
+    max-height: 250px;
+    overflow-y: auto;
+    background: rgba(31, 41, 55, 0.98);
+    border: 2px solid #6366f1;
+    border-top: none;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.option {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: transparent;
+    border: none;
+    color: #e5e7eb;
+    font-size: 0.95rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s;
+}
+
+.option:hover {
+    background: rgba(99, 102, 241, 0.2);
+}
+
+.option.selected {
+    background: rgba(99, 102, 241, 0.3);
+    color: #fff;
+}
+
+.fontName {
+    font-size: 1rem;
+}
+
+.fontCategory {
+    font-size: 0.75rem;
+    color: #9ca3af;
+    text-transform: capitalize;
+}
+
+/* Scrollbar */
+.dropdown::-webkit-scrollbar {
+    width: 6px;
+}
+
+.dropdown::-webkit-scrollbar-track {
+    background: rgba(31, 41, 55, 0.5);
+}
+
+.dropdown::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.5);
+    border-radius: 3px;
+}

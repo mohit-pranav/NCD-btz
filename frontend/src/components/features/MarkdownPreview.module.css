@@ -1,0 +1,99 @@
+.markdownPreview {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.9) 0%, rgba(31, 41, 55, 0.9) 100%);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e5e7eb;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.markdownPreview h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(99, 102, 241, 0.5);
+}
+
+.markdownPreview h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #a5b4fc;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.markdownPreview h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #c4b5fd;
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.markdownPreview p {
+    margin-bottom: 0.75rem;
+    color: #d1d5db;
+}
+
+.markdownPreview strong {
+    color: #f9fafb;
+    font-weight: 600;
+}
+
+.markdownPreview em {
+    color: #a5b4fc;
+    font-style: italic;
+}
+
+.markdownPreview ul {
+    margin: 0.75rem 0;
+    padding-left: 1.5rem;
+    list-style: none;
+}
+
+.markdownPreview li {
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: 0.5rem;
+    color: #d1d5db;
+}
+
+.markdownPreview li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #6366f1;
+    font-weight: bold;
+}
+
+.markdownPreview hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, rgba(99, 102, 241, 0.3), rgba(139, 92, 246, 0.3), rgba(99, 102, 241, 0.3));
+    margin: 1.5rem 0;
+}
+
+/* Scrollbar styling */
+.markdownPreview::-webkit-scrollbar {
+    width: 8px;
+}
+
+.markdownPreview::-webkit-scrollbar-track {
+    background: rgba(31, 41, 55, 0.5);
+    border-radius: 4px;
+}
+
+.markdownPreview::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.5);
+    border-radius: 4px;
+}
+
+.markdownPreview::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.7);
+}
